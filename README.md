@@ -72,7 +72,7 @@ aiops-agent/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/ElPedro225/aiops-agent.git
+git clone https://github.com/Pedriux0/aiops-agent.git
 cd aiops-agent
 
 # 2. Create and activate a virtual environment
